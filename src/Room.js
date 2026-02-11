@@ -1,5 +1,5 @@
 import React, { useState } from "react";
-import { MeetingProvider, useMeeting } from "@videosdk.live/react-sdk";
+import { MeetingProvider } from "@videosdk.live/react-sdk";
 
 const Room = ({ initialRoomId }) => {
   const [currentRoomId, setCurrentRoomId] = useState(initialRoomId);
